@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.GameActivity" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/blue</item>
+        <item name="colorPrimaryDark">@color/blue</item>
+    </style>
+
+    <style name="Base.Theme.MainActivity" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/green</item>
+        <item name="colorPrimaryDark">@color/green</item>
+    </style>
+
+    <style name="Base.Theme.Result" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/ice_blue</item>
+        <item name="colorPrimaryDark">@color/ice_blue</item>
+    </style>
+
+    <style name="Theme.Result" parent="Base.Theme.MainActivity" />
+
+    <style name="Theme.MathGame" parent="Base.Theme.MainActivity" />
+
+    <style name="Theme.Game" parent="Base.Theme.GameActivity" />
+</resources>
